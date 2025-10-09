@@ -48,8 +48,8 @@ def set_metadata():
     creator.text = meta['autor']
 
     # idioma
-    creator = metadata.find('{http://purl.org/dc/elements/1.1/}language')
-    creator.text = meta['idioma']
+    lenguaje = metadata.find('{http://purl.org/dc/elements/1.1/}language')
+    lenguaje.text = meta['idioma']
 
     # publisher
     publisher = metadata.find('{http://purl.org/dc/elements/1.1/}publisher')

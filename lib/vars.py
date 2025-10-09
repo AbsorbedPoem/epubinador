@@ -34,4 +34,6 @@ def setMeta():
 
     doc = Document(f'{root_path}/01. Sinópsis.docx')
     global descripcion_caca
-    descripcion_caca = '\n'.join([paragraph.text for paragraph in doc.paragraphs])
+    descripcion_caca = ' '.join([paragraph.text for paragraph in doc.paragraphs])
+    descripcion_caca = descripcion_caca.replace("  ", " ")
+    descripcion_caca = f"&lt;p&gt;{descripcion_caca}&lt;/p&gt;"
