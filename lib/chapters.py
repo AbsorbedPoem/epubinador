@@ -109,6 +109,10 @@ def prepare_part_page(number:str, title:str):
     return save_name
 
 def add_portada():
+    
+    if (not os.path.isdir(f'{output_path}OEBPS/Text/')):
+        os.mkdir(f'{output_path}OEBPS/Text/')
+
     shutil.copy('./templates/cubierta.xhtml', f'{output_path}OEBPS/Text/Portada.xhtml')
     routes['pre'].append({
         'path' : 'Portada.xhtml',
